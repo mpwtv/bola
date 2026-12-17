@@ -1,15 +1,10 @@
 #EXTM3U
-# Updated : 2026-12-17 02:27 UTC
-# Total   : 26 kenh
-# CHUOICHIENTV        : 26 kenh
+# Updated : 2026-12-17 08:42 UTC
+# Total   : 25 kenh
+# CHUOICHIENTV        : 25 kenh
 
 
-# ══ CHUOICHIENTV (26 kenh) ══
-
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="CHUOICHIENTV",[07h30] Bucaramanga vs Santa Fe
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
+# ══ CHUOICHIENTV (25 kenh) ══
 
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132624_d8d66b82.png" group-title="CHUOICHIENTV",[15h00] Kasem Bundit University vs Police Tero
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
