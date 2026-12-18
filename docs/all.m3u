@@ -1,12 +1,12 @@
 #EXTM3U
-# Updated : 2026-12-18 02:14 UTC
+# Updated : 2026-12-18 08:18 UTC
 # Total   : 58 kenh
 # CHUOICHIENTV        : 58 kenh
 
 
 # ══ CHUOICHIENTV (58 kenh) ══
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png" group-title="CHUOICHIENTV",[15h30] Persik Kediri vs Malut United
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="CHUOICHIENTV",[15h30] PSS Sleman vs Persijap
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
