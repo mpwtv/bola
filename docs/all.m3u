@@ -1,10 +1,10 @@
 #EXTM3U
-# Updated : 2026-12-25 00:43 UTC
-# Total   : 11 kenh
-# CHUOICHIENTV        : 11 kenh
+# Updated : 2026-12-25 07:00 UTC
+# Total   : 10 kenh
+# CHUOICHIENTV        : 10 kenh
 
 
-# ══ CHUOICHIENTV (11 kenh) ══
+# ══ CHUOICHIENTV (10 kenh) ══
 
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130647_3a27cac2.png" group-title="CHUOICHIENTV",[14h00] Wofoo Tai Po vs Eastern
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
@@ -21,15 +21,10 @@ https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131738_2e056dda.png" group-title="CHUOICHIENTV",[19h00] Chainat vs Police Tero
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20250823_192612_72e9a551.webp" group-title="CHUOICHIENTV",[19h15] Công An Hà Nội vs Bắc Ninh
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="CHUOICHIENTV",[19h50] Al-Jazira vs Al-Dhafra
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
@@ -44,7 +39,7 @@ https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133324_091889c9.png" group-title="CHUOICHIENTV",[22h00] Manama vs Al Najma
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125815_07a155b3.png" group-title="CHUOICHIENTV",[22h35] Shabab Al Ahli Dubai vs Al Wahda FC
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv//
